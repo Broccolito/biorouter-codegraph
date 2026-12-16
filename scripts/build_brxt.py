@@ -32,6 +32,7 @@ TOP_FILES = [
     "licenses/CodeGraph/LICENSE",
     "pyproject.toml",
     "uv.lock",
+    "icon.svg",
 ]
 EXCLUDE_PARTS = {"__pycache__", "engine", "run", ".pytest_cache"}
 # A fixed timestamp keeps the archive byte-for-byte reproducible.
